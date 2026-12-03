@@ -2,8 +2,7 @@ cask "ducko" do
   version "0.16.0"
   sha256 "b20b1cb49665d3e64daa84618c79014a98d8a2a1b7c7fb13b34a574d7b75fa65"
 
-  url "https://github.com/ducko-im/ducko/releases/download/#{version}/Ducko-#{version}.zip",
-      verified: "github.com/ducko-im/ducko/"
+  url "https://github.com/ducko-im/ducko/releases/download/#{version}/Ducko-#{version}.zip"
   name "Ducko"
   desc "XMPP chat client"
   homepage "https://ducko.im/"
