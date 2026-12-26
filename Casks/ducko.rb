@@ -1,6 +1,6 @@
 cask "ducko" do
-  version "0.23.0"
-  sha256 "781cb6dc3f521e0075ef4608af084c66243afd72b08a03bd51d37dca45ca865e"
+  version "0.24.0"
+  sha256 "b5f3176c162744a6b9f8e3406fe7fd0518d9477badabbda042d264d39ccdc4bd"
 
   url "https://github.com/ducko-im/ducko/releases/download/#{version}/Ducko-#{version}.zip"
   name "Ducko"
