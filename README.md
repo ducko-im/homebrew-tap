@@ -1,6 +1,6 @@
 # Ducko Homebrew Tap
 
-[Homebrew](https://brew.sh) cask for [Ducko](https://ducko.im), a native macOS XMPP client.
+[Homebrew](https://brew.sh) cask for [Ducko](https://ducko.im), a native, open-source XMPP client for the Mac.
 
 ```sh
 brew install ducko-im/tap/ducko
